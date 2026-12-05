@@ -6,7 +6,7 @@
     "via": null
   },
   "system_prompt": {
-    "status": "gap",
+    "status": "uploaded",
     "why": null
   },
   "instructions": {
@@ -20,7 +20,15 @@
     "provider": "muse",
     "model": "muse-spark-1.3",
     "reasoning_effort": "unset",
-    "notes": "Built in the Muse browser agent. No MCP servers were used. No instruction files were present in the workspace. System-prompt gap: the harness (Muse browser agent) never shows the system prompt to the agent, and no recorded session carries it."
+    "notes": "Built in the Muse browser agent. No MCP servers were used. No instruction files were present in the workspace. The system prompt is uploaded beside this run record as system-prompt.md."
   },
-  "context": []
+  "context": [
+    {
+      "name": "system-prompt.md",
+      "sha256": "d932f1fc403fc13650a34455ba6486886eb696516700b96899bd955a26f6a764",
+      "bytes": 424,
+      "role": "system-prompt",
+      "kind": "file"
+    }
+  ]
 }
