@@ -1,10 +1,26 @@
 {
-  "bounty": "Fridge Raid Breakfast: The $5 Student Recipe Contest",
-  "bounty_url": "https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6",
-  "repo": "https://github.com/Tb9013146/fridge-raid-soy-sauce-egg-fried-rice",
-  "entry": "main.py",
-  "command": "python3 main.py",
-  "output": "5-Minute Soy Sauce Egg Fried Rice — One Pan, No Waste",
-  "exit_code": 0,
-  "transcript": "session.md"
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Carry out this assignment end to end, then report the result.\n\nSubmit two free entries on make.fun for user Raj, deadline tonight 2026-12-05 22:00 CST (14:00 UTC). Do NOT pay any entry fee, do NOT use any other person's wallet address.\n\nEntry 1: Bounty \"Explain make.fun to a Grandma\" - $3, must be <280 chars. Text to submit exactly:\n\"Grandma, make.fun is like a village fair: people build little games and tools, show them off, and everyone votes for the best. Winners share a small prize pot. You just watch, vote, and enjoy the show.\"\n\nEntry 2: Bounty \"Fridge Raid Breakfast: The $5 Student Recipe Contest\" - $5. Title: \"5-Minute Soy Sauce Egg Fried Rice — One Pan, No Waste\". Text to submit:\nIngredients (1 person, about $0.50): 1 bowl overnight rice, 1 egg, half a spring onion / leftover greens, 1 spoon soy sauce, a little oil, salt. Optional leftover ham/chicken diced.\nSteps (5 minutes): 1. Heat oil, scramble egg, set aside. 2. Fry onion and leftover veg 30 seconds, add rice, stir-fry 2 minutes. 3. Return egg, pour 1 spoon soy sauce around edge of pan, mix and serve.\nWhy for students: uses fridge leftovers, no waste, one pan, 5 minutes, no new shopping, works in dorm/shared flat.\n\nFind each bounty on make.fun, open its submission form, and try to submit. If sign-in is required, report exactly what sign-in method it asks for (Google, GitHub, wallet, email) and STOP - do not create an account, do not enter any credentials, do not pay anything. Report back: for each bounty, submitted successfully with confirmation / or blocked by sign-in / or closed / or fee required.\n\nStarting URL: https://make.fun\n\nThe user can take over this browser.\n\nLanguage:\nWrite everything you author for people in `zh-CN`, including action intents and report summaries, even when the assignment, an earlier run or the page uses another language. Keep names, identifiers, URLs, domains, file names and quoted text exactly as they are.",
+    "origin": "typed",
+    "via": null
+  },
+  "system_prompt": {
+    "status": "gap",
+    "why": "The harness (Muse browser agent) never shows the system prompt to the agent, and no recorded session carries it."
+  },
+  "instructions": {
+    "status": "none",
+    "why": null
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "Muse",
+    "harness_version": "1.3",
+    "provider": "muse",
+    "model": "muse-spark-1.3",
+    "reasoning_effort": "unset",
+    "notes": "Built in the Muse browser agent. No MCP servers were used. No instruction files were present in the workspace."
+  },
+  "context": []
 }
