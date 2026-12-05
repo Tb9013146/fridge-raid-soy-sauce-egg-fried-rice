@@ -1,0 +1,10 @@
+{
+  "bounty": "Fridge Raid Breakfast: The $5 Student Recipe Contest",
+  "bounty_url": "https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6",
+  "repo": "https://github.com/Tb9013146/fridge-raid-soy-sauce-egg-fried-rice",
+  "entry": "main.py",
+  "command": "python3 main.py",
+  "output": "5-Minute Soy Sauce Egg Fried Rice — One Pan, No Waste",
+  "exit_code": 0,
+  "transcript": "session.md"
+}
